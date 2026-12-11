@@ -26,7 +26,7 @@ I work for moments of clarity after solving the last piece of a challenging prob
 
 - **BC Public Service, Ministry of Education and Child Care (Jan 2024 – May 2026).** Built Spring Boot and PostgreSQL services for the data collection platforms behind the [Education Data Exchange](https://www2.gov.bc.ca/gov/content/education-training/k-12/administration/program-management/data-collections/education-data-exchange-engagement), serving over 1,950 schools across British Columbia. Cut key load times from 30+ seconds to under one second.
 - **Harled.** Full stack developer delivering Royal Canadian Air Force work under a Federal contract.
-- **Startups.** Built SaaS products in the Finance and Health domain.
+- **Startups.** Built SaaS products in the Finance and Healthcare domains.
 
 BA in Cognitive Systems from UBC (computer science, linguistics, philosophy, and psychology).
 
